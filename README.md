@@ -1,2 +1,1 @@
-# NNPTUD-S2
-Lớp NNPTUD-Sáng t2
+# 2280603326 - Phạm Ngọc Trai
